@@ -1,0 +1,752 @@
+[
+  {
+    "id": "frappe-caramel",
+    "name": "Фраппе с карамелью",
+    "image": "catalog/frappe-caramel",
+    "detail": "",
+    "price": 420,
+    "portion": "350 мл",
+    "category": "Фраппе",
+    "group": "Кофе"
+  },
+  {
+    "id": "latte",
+    "name": "Латте",
+    "image": "catalog/latte",
+    "detail": "",
+    "price": 385,
+    "portion": "300 мл",
+    "category": "Кофе",
+    "group": "Кофе"
+  },
+  {
+    "id": "cap",
+    "name": "Капучино",
+    "image": "catalog/cap",
+    "detail": "",
+    "price": 360,
+    "portion": "300 мл",
+    "category": "Кофе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-43",
+    "name": "Раф Классический",
+    "image": "catalog/item-43",
+    "detail": "",
+    "price": 420,
+    "portion": "350 мл",
+    "category": "Кофе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-47",
+    "name": "Флэт Уайт",
+    "image": "catalog/item-47",
+    "detail": "",
+    "price": 415,
+    "portion": "350 мл",
+    "category": "Кофе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-48",
+    "name": "Голден Макиато",
+    "image": "catalog/item-48",
+    "detail": "",
+    "price": 425,
+    "portion": "350 мл",
+    "category": "Кофе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-45",
+    "name": "Мокка Белый Шоколад",
+    "image": "catalog/item-45",
+    "detail": "",
+    "price": 415,
+    "portion": "350 мл",
+    "category": "Кофе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-41",
+    "name": "Колд Брю Латте",
+    "image": "catalog/item-41",
+    "detail": "",
+    "price": 420,
+    "portion": "350 мл",
+    "category": "Кофе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-42",
+    "name": "Колд Брю",
+    "image": "catalog/item-42",
+    "detail": "",
+    "price": 405,
+    "portion": "350 мл",
+    "category": "Кофе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-49",
+    "name": "Раф Ванилла",
+    "image": "catalog/item-49",
+    "detail": "",
+    "price": 440,
+    "portion": "350 мл",
+    "category": "Кофе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-4",
+    "name": "Фраппе Мокка",
+    "image": "catalog/item-4",
+    "detail": "",
+    "price": 420,
+    "portion": "350 мл",
+    "category": "Фраппе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-0",
+    "name": "Фраппе Сливочная Малина",
+    "image": "catalog/item-0",
+    "detail": "",
+    "price": 420,
+    "portion": "350 мл",
+    "category": "Фраппе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-1",
+    "name": "Фраппе Маття",
+    "image": "catalog/item-1",
+    "detail": "",
+    "price": 415,
+    "portion": "350 мл",
+    "category": "Фраппе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-2",
+    "name": "Фраппе Ванилла",
+    "image": "catalog/item-2",
+    "detail": "",
+    "price": 400,
+    "portion": "350 мл",
+    "category": "Фраппе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-3",
+    "name": "Фраппе Шоколадный",
+    "image": "catalog/item-3",
+    "detail": "",
+    "price": 400,
+    "portion": "350 мл",
+    "category": "Фраппе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-6",
+    "name": "Фраппе Классический",
+    "image": "catalog/item-6",
+    "detail": "",
+    "price": 405,
+    "portion": "350 мл",
+    "category": "Фраппе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-8",
+    "name": "Охлажденный Черный Чай Вишня-Юдзу",
+    "image": "catalog/item-8",
+    "detail": "",
+    "price": 380,
+    "portion": "350 мл",
+    "category": "Чай",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-9",
+    "name": "Охлажденный Жасминовый Чай Смородина-Малина",
+    "image": "catalog/item-9",
+    "detail": "",
+    "price": 410,
+    "portion": "350 мл",
+    "category": "Чай",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-11",
+    "name": "Охлажденный Мятный Чай Персик-Нектарин",
+    "image": "catalog/item-11",
+    "detail": "",
+    "price": 380,
+    "portion": "350 мл",
+    "category": "Чай",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-35",
+    "name": "Пряный Чай Латте",
+    "image": "catalog/item-35",
+    "detail": "",
+    "price": 385,
+    "portion": "350 мл",
+    "category": "Чай",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-36",
+    "name": "Охлажденный Зеленый Чай Жасмин Манго",
+    "image": "catalog/item-36",
+    "detail": "",
+    "price": 345,
+    "portion": "350 мл",
+    "category": "Чай",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-38",
+    "name": "Горячий Шоколад",
+    "image": "catalog/item-38",
+    "detail": "",
+    "price": 380,
+    "portion": "350 мл",
+    "category": "Без кофе",
+    "group": "Кофе"
+  },
+  {
+    "id": "item-39",
+    "name": "Маття Чай Латте",
+    "image": "catalog/item-39",
+    "detail": "",
+    "price": 390,
+    "portion": "350 мл",
+    "category": "Чай",
+    "group": "Кофе"
+  },
+  {
+    "id": "croissant",
+    "name": "Миндальный круассан",
+    "image": "catalog/croissant",
+    "detail": "",
+    "price": 350,
+    "portion": "100 г",
+    "category": "Выпечка",
+    "group": "Еда"
+  },
+  {
+    "id": "item-156",
+    "name": "Круассан Классический",
+    "image": "catalog/item-156",
+    "detail": "",
+    "price": 245,
+    "portion": "70 г",
+    "category": "Выпечка",
+    "group": "Еда"
+  },
+  {
+    "id": "item-146",
+    "name": "Круассан с сыром",
+    "image": "catalog/item-146",
+    "detail": "",
+    "price": 265,
+    "portion": "100 г",
+    "category": "Выпечка",
+    "group": "Еда"
+  },
+  {
+    "id": "item-147",
+    "name": "Круассан с шоколадом",
+    "image": "catalog/item-147",
+    "detail": "",
+    "price": 290,
+    "portion": "100 г",
+    "category": "Выпечка",
+    "group": "Еда"
+  },
+  {
+    "id": "item-143",
+    "name": "Брецель с солёным маслом",
+    "image": "catalog/item-143",
+    "detail": "",
+    "price": 395,
+    "portion": "79 г",
+    "category": "Выпечка",
+    "group": "Еда"
+  },
+  {
+    "id": "item-144",
+    "name": "Донат Клубничный",
+    "image": "catalog/item-144",
+    "detail": "",
+    "price": 160,
+    "portion": "70 г",
+    "category": "Выпечка",
+    "group": "Еда"
+  },
+  {
+    "id": "item-145",
+    "name": "Бельгийская вафля",
+    "image": "catalog/item-145",
+    "detail": "",
+    "price": 270,
+    "portion": "90 г",
+    "category": "Выпечка",
+    "group": "Еда"
+  },
+  {
+    "id": "item-148",
+    "name": "Маффин Сочная черника",
+    "image": "catalog/item-148",
+    "detail": "",
+    "price": 240,
+    "portion": "120 г",
+    "category": "Выпечка",
+    "group": "Еда"
+  },
+  {
+    "id": "item-155",
+    "name": "Маффин Шоколадная лава",
+    "image": "catalog/item-155",
+    "detail": "",
+    "price": 240,
+    "portion": "120 г",
+    "category": "Выпечка",
+    "group": "Еда"
+  },
+  {
+    "id": "cheese",
+    "name": "Чизкейк Нью-Йорк",
+    "image": "catalog/cheese",
+    "detail": "",
+    "price": 400,
+    "portion": "160 г",
+    "category": "Десерты",
+    "group": "Еда"
+  },
+  {
+    "id": "item-141",
+    "name": "Чизкейк Малиновый",
+    "image": "catalog/item-141",
+    "detail": "",
+    "price": 365,
+    "portion": "145 г",
+    "category": "Десерты",
+    "group": "Еда"
+  },
+  {
+    "id": "item-15",
+    "name": "Чизкейк Лимонный курд",
+    "image": "catalog/item-15",
+    "detail": "",
+    "price": 380,
+    "portion": "110 г",
+    "category": "Десерты",
+    "group": "Еда"
+  },
+  {
+    "id": "item-132",
+    "name": "Морковный торт",
+    "image": "catalog/item-132",
+    "detail": "",
+    "price": 395,
+    "portion": "115 г",
+    "category": "Десерты",
+    "group": "Еда"
+  },
+  {
+    "id": "item-133",
+    "name": "Картошка с воздушным рисом",
+    "image": "catalog/item-133",
+    "detail": "",
+    "price": 240,
+    "portion": "60 г",
+    "category": "Десерты",
+    "group": "Еда"
+  },
+  {
+    "id": "item-135",
+    "name": "Эстерхази",
+    "image": "catalog/item-135",
+    "detail": "",
+    "price": 410,
+    "portion": "120 г",
+    "category": "Десерты",
+    "group": "Еда"
+  },
+  {
+    "id": "item-137",
+    "name": "Маковый торт",
+    "image": "catalog/item-137",
+    "detail": "",
+    "price": 395,
+    "portion": "120 г",
+    "category": "Десерты",
+    "group": "Еда"
+  },
+  {
+    "id": "item-138",
+    "name": "Тарталетка с голубикой",
+    "image": "catalog/item-138",
+    "detail": "",
+    "price": 445,
+    "portion": "110 г",
+    "category": "Десерты",
+    "group": "Еда"
+  },
+  {
+    "id": "item-140",
+    "name": "Брауни Пекан с карамелью",
+    "image": "catalog/item-140",
+    "detail": "",
+    "price": 370,
+    "portion": "100 г",
+    "category": "Десерты",
+    "group": "Еда"
+  },
+  {
+    "id": "item-160",
+    "name": "Сэндвич с ростбифом",
+    "image": "catalog/item-160",
+    "detail": "",
+    "price": 510,
+    "portion": "190 г",
+    "category": "Сэндвичи",
+    "group": "Еда"
+  },
+  {
+    "id": "item-161",
+    "name": "Сэндвич с курицей гриль",
+    "image": "catalog/item-161",
+    "detail": "",
+    "price": 510,
+    "portion": "190 г",
+    "category": "Сэндвичи",
+    "group": "Еда"
+  },
+  {
+    "id": "item-162",
+    "name": "Сэндвич с форелью",
+    "image": "catalog/item-162",
+    "detail": "",
+    "price": 565,
+    "portion": "165 г",
+    "category": "Сэндвичи",
+    "group": "Еда"
+  },
+  {
+    "id": "item-163",
+    "name": "Киш с индейкой, овощами и сыром",
+    "image": "catalog/item-163",
+    "detail": "",
+    "price": 370,
+    "portion": "160 г",
+    "category": "Сэндвичи",
+    "group": "Еда"
+  },
+  {
+    "id": "item-165",
+    "name": "Сэндвич с курицей и Коул Слоу",
+    "image": "catalog/item-165",
+    "detail": "",
+    "price": 410,
+    "portion": "210 г",
+    "category": "Сэндвичи",
+    "group": "Еда"
+  },
+  {
+    "id": "item-167",
+    "name": "Ролл-кесадилья с курицей",
+    "image": "catalog/item-167",
+    "detail": "",
+    "price": 445,
+    "portion": "250 г",
+    "category": "Сэндвичи",
+    "group": "Еда"
+  },
+  {
+    "id": "item-171",
+    "name": "Круассан-ролл с индейкой и вяленым томатом",
+    "image": "catalog/item-171",
+    "detail": "",
+    "price": 445,
+    "portion": "180 г",
+    "category": "Сэндвичи",
+    "group": "Еда"
+  },
+  {
+    "id": "item-173",
+    "name": "Тост с индейкой и сыром",
+    "image": "catalog/item-173",
+    "detail": "",
+    "price": 395,
+    "portion": "145 г",
+    "category": "Сэндвичи",
+    "group": "Еда"
+  },
+  {
+    "id": "item-27",
+    "name": "Картофельные драники с риетом из тунца",
+    "image": "catalog/item-27",
+    "detail": "",
+    "price": 420,
+    "portion": "190 г",
+    "category": "Завтраки",
+    "group": "Еда"
+  },
+  {
+    "id": "item-169",
+    "name": "Булочка с беконом, омлетом и сыром",
+    "image": "catalog/item-169",
+    "detail": "",
+    "price": 395,
+    "portion": "165 г",
+    "category": "Завтраки",
+    "group": "Еда"
+  },
+  {
+    "id": "divage",
+    "name": "Латте Бархатная Вишня с Мятой",
+    "price": 555,
+    "portion": "450 мл",
+    "image": "catalog/divage",
+    "detail": "",
+    "category": "STARS × Divage",
+    "group": "Кофе"
+  },
+  {
+    "id": "winter-0",
+    "name": "Латте Орехово-Ирисный",
+    "price": 490,
+    "portion": "450 мл",
+    "image": "catalog/winter-0",
+    "detail": "",
+    "category": "Новый год",
+    "group": "Кофе"
+  },
+  {
+    "id": "winter-1",
+    "name": "Латте Имбирно-Пряничный",
+    "price": 490,
+    "portion": "450 мл",
+    "image": "catalog/winter-1",
+    "detail": "",
+    "category": "Новый год",
+    "group": "Кофе"
+  },
+  {
+    "id": "chako-0",
+    "name": "CHAKO LAB DUAL-LAYER TUMBLER TROPIC",
+    "price": 3700,
+    "portion": "1 шт.",
+    "image": "catalog/chako-0",
+    "detail": "",
+    "category": "STARS × CHAKO LAB",
+    "group": "Товар"
+  },
+  {
+    "id": "chako-1",
+    "name": "CHAKO LAB MILK POD CANDY",
+    "price": 4100,
+    "portion": "1 шт.",
+    "image": "catalog/chako-1",
+    "detail": "",
+    "category": "STARS × CHAKO LAB",
+    "group": "Товар"
+  },
+  {
+    "id": "chako-2",
+    "name": "CHAKO LAB BAWANG CUP BUBBLEGUM",
+    "price": 4300,
+    "portion": "1 шт.",
+    "image": "catalog/chako-2",
+    "detail": "",
+    "category": "STARS × CHAKO LAB",
+    "group": "Товар"
+  },
+  {
+    "id": "gzhel",
+    "name": "Фарфоровый стакан STARS × Гжель",
+    "price": 4990,
+    "portion": "1 шт.",
+    "image": "catalog/gzhel",
+    "detail": "",
+    "category": "STARS × Гжель",
+    "group": "Товар"
+  },
+  {
+    "id": "author-0",
+    "name": "Цикорий Сливочная Карамель",
+    "price": 370,
+    "portion": "350 мл",
+    "image": "catalog/author-0",
+    "detail": "",
+    "category": "Авторские напитки",
+    "group": "Кофе"
+  },
+  {
+    "id": "author-1",
+    "name": "Цикорий Молочный",
+    "price": 335,
+    "portion": "350 мл",
+    "image": "catalog/author-1",
+    "detail": "Горячий напиток на основе молока и цикория.",
+    "category": "Авторские напитки",
+    "group": "Кофе"
+  },
+  {
+    "id": "author-2",
+    "name": "Ходзича Латте",
+    "price": 405,
+    "portion": "350 мл",
+    "image": "catalog/author-2",
+    "detail": "",
+    "category": "Авторские напитки",
+    "group": "Кофе"
+  },
+  {
+    "id": "author-3",
+    "name": "Бамбл Маття",
+    "price": 435,
+    "portion": "350 мл",
+    "image": "catalog/author-3",
+    "detail": "",
+    "category": "Авторские напитки",
+    "group": "Кофе"
+  },
+  {
+    "id": "americano",
+    "name": "Американо",
+    "price": 340,
+    "portion": "350 мл",
+    "image": "catalog/americano",
+    "detail": "",
+    "category": "Кофе",
+    "group": "Кофе"
+  },
+  {
+    "id": "salad-quinoa",
+    "name": "Боул с киноа и индейкой",
+    "price": 545,
+    "portion": "1 порция",
+    "image": "catalog/salad-quinoa",
+    "detail": "",
+    "category": "Салаты и боулы",
+    "group": "Еда"
+  },
+  {
+    "id": "salad-rice",
+    "name": "Боул с рисом и креветками",
+    "price": 595,
+    "portion": "1 порция",
+    "image": "catalog/salad-rice",
+    "detail": "",
+    "category": "Салаты и боулы",
+    "group": "Еда"
+  },
+  {
+    "id": "dark-sandwich",
+    "name": "Сандвич с индейкой на темном хлебе",
+    "price": 540,
+    "portion": "1 порция",
+    "image": "catalog/dark-sandwich",
+    "detail": "Индейка, сливочный сыр, помидоры и салат на тёмном хлебе с семенами.",
+    "category": "Сэндвичи",
+    "group": "Еда"
+  },
+  {
+    "id": "mocha",
+    "name": "Мокка",
+    "category": "Кофе",
+    "price": 415,
+    "portion": "350 мл",
+    "group": "Кофе",
+    "detail": "",
+    "image": "catalog/mocha"
+  },
+  {
+    "id": "espresso",
+    "name": "Двойной эспрессо",
+    "category": "Кофе",
+    "price": 245,
+    "portion": "350 мл",
+    "group": "Кофе",
+    "detail": "",
+    "image": "catalog/espresso"
+  },
+  {
+    "id": "filter",
+    "name": "Фильтр-кофе",
+    "category": "Кофе",
+    "price": 285,
+    "portion": "350 мл",
+    "group": "Кофе",
+    "detail": "",
+    "image": "catalog/filter"
+  },
+  {
+    "id": "winter-2",
+    "name": "Горячий Шоколад Смородиновый Пирог",
+    "category": "Новый год",
+    "price": 465,
+    "portion": "450 мл",
+    "group": "Кофе",
+    "detail": "",
+    "image": "catalog/winter-2"
+  },
+  {
+    "id": "winter-3",
+    "name": "Рождественский Пунш с Пряностями",
+    "category": "Новый год",
+    "price": 445,
+    "portion": "450 мл",
+    "group": "Кофе",
+    "detail": "",
+    "image": "catalog/winter-3"
+  },
+  {
+    "id": "author-4",
+    "name": "Маття Тоник",
+    "image": "catalog/author-4",
+    "group": "Кофе",
+    "category": "Авторские напитки",
+    "price": 410,
+    "portion": "350 мл",
+    "detail": ""
+  },
+  {
+    "id": "author-5",
+    "name": "Латте Лимонный курд с шоколадом",
+    "image": "catalog/author-5",
+    "group": "Кофе",
+    "category": "Авторские напитки",
+    "price": 430,
+    "portion": "350 мл",
+    "detail": ""
+  },
+  {
+    "id": "author-6",
+    "name": "Сливочный Убэ с Черной Смородиной",
+    "image": "catalog/author-6",
+    "group": "Кофе",
+    "category": "Авторские напитки",
+    "price": 495,
+    "portion": "350 мл",
+    "detail": ""
+  },
+  {
+    "id": "author-7",
+    "name": "Латте Кленовый Тарт с Соленой Карамелью",
+    "image": "catalog/author-7",
+    "group": "Кофе",
+    "category": "Авторские напитки",
+    "price": 485,
+    "portion": "350 мл",
+    "detail": ""
+  }
+]

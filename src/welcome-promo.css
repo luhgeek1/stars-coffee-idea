@@ -1,0 +1,229 @@
+.welcome-promo {
+  --welcome-margin: clamp(18px, 5.7vw, 24px);
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(360px, calc(100% - 2 * var(--welcome-margin)));
+  max-width: none;
+  max-height: calc(
+    100dvh - 32px - env(safe-area-inset-top, 0px) -
+      env(safe-area-inset-bottom, 0px)
+  );
+  padding: 0;
+  border: 1px solid #fff5;
+  border-radius: 26px;
+  box-shadow: 0 18px 58px #172e3052;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  color: #fff7e6;
+  background: #0f352e;
+}
+
+.welcome-promo::backdrop {
+  background: #203d393d;
+  transition: opacity 230ms ease;
+}
+
+body:has(.welcome-promo[open]) .app-shell > * {
+  filter: blur(8px);
+  transition: filter 230ms ease;
+}
+
+body:has(.welcome-promo[data-exiting="true"]) .app-shell > * {
+  filter: none;
+}
+
+.welcome-promo[data-exiting="true"]::backdrop {
+  opacity: 0;
+}
+
+@starting-style {
+  .welcome-promo[open]::backdrop {
+    opacity: 0;
+  }
+}
+
+.welcome-content {
+  --welcome-gutter: clamp(15px, 4.6vw, 20px);
+  background: #25203d;
+}
+
+.welcome-scene {
+  isolation: isolate;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding-inline: var(--welcome-gutter);
+}
+
+.welcome-photo,
+.welcome-scene::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.welcome-photo {
+  height: auto;
+}
+
+.welcome-scene::after {
+  content: "";
+  pointer-events: none;
+}
+
+.welcome-almond {
+  min-height: clamp(270px, 39dvh, 350px);
+  background: linear-gradient(#0e2922, #16362d);
+  padding-top: 10px;
+  padding-bottom: 21px;
+}
+
+.welcome-almond .welcome-photo {
+  top: auto;
+  left: auto;
+  width: 91%;
+  mask-image: radial-gradient(ellipse 110% 95% at 76% 92%, #000 55%, transparent 100%);
+}
+
+.welcome-almond::after {
+  background: linear-gradient(90deg, #0f322c9e, transparent 62%);
+}
+
+.welcome-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.welcome-logo {
+  width: 33px;
+  height: 33px;
+}
+
+.welcome-close {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.welcome-close:focus-visible {
+  outline-color: currentColor;
+}
+
+.welcome-title {
+  width: 100%;
+  max-width: none;
+  font-size: clamp(29px, 8.7vw, 37px);
+  line-height: 1.05;
+  font-weight: 780;
+  letter-spacing: -0.045em;
+  transform: none;
+}
+
+.welcome-title:focus {
+  outline: none;
+}
+
+.welcome-offer {
+  position: relative;
+  max-width: 44%;
+}
+
+.welcome-almond .welcome-offer {
+  margin-top: auto;
+}
+
+.welcome-offer-name {
+  font-size: clamp(19px, 5.5vw, 22px);
+  line-height: 1.05;
+  font-weight: 750;
+}
+
+.welcome-offer-name span {
+  display: block;
+  margin-top: 5px;
+  font-size: clamp(13px, 3.6vw, 15px);
+  font-weight: 550;
+  line-height: 1.16;
+  letter-spacing: -0.01em;
+}
+
+.welcome-offer-price {
+  margin-top: 8px;
+  font-size: clamp(32px, 9.5vw, 39px);
+  line-height: 1;
+  font-weight: 850;
+  letter-spacing: -0.06em;
+  white-space: nowrap;
+  color: #ffe0aa;
+}
+
+.welcome-berry {
+  justify-content: center;
+  align-items: flex-end;
+  min-height: clamp(189px, 29dvh, 255px);
+  padding-block: 14px;
+  text-align: right;
+  background: #25203d;
+}
+
+.welcome-berry .welcome-photo {
+  top: 50%;
+  bottom: auto;
+  width: 91%;
+  transform: translateY(-50%);
+  mask-image:
+    linear-gradient(90deg, #000 69%, transparent),
+    linear-gradient(transparent, #000 16%, #000 83%, transparent);
+  mask-composite: intersect;
+}
+
+.welcome-berry::after {
+  background: linear-gradient(270deg, #221b3799, transparent 51%);
+}
+
+.welcome-berry .welcome-offer-price {
+  color: #f1daf8;
+}
+
+.welcome-footer {
+  padding: 4px var(--welcome-gutter) 15px;
+  background: #25203d;
+}
+
+.welcome-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 48px;
+  border-radius: 28px;
+  color: #17392f;
+  background: #c7edda;
+  font-size: 16px;
+  font-weight: 750;
+}
+
+@media (max-height: 600px) {
+  .welcome-almond {
+    padding-bottom: 15px;
+  }
+
+  .welcome-footer {
+    padding-bottom: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-promo::backdrop {
+    transition: none;
+  }
+}
